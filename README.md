@@ -26,6 +26,6 @@ This repository hosts my personal portfolio, showcasing selected work across cyb
 
 ## About Me
 
-I am currently seeking an internship from **September 2026 to April 2027**, where I can apply my technical foundation while gaining industry experience in cybersecurity, IT, data, and digital technology.
+I am currently seeking an internship from ** 7 September 2026 to 9 April 2027**, where I can apply my technical foundation while gaining industry experience in cybersecurity, IT, data, and digital technology.
 
 For a more detailed overview of my projects, contributions, extracurricular activities and technical capabilities, visit my portfolio above.
